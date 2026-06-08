@@ -1,0 +1,75 @@
+Build a complete single-page HTML website for a local service business.
+
+## BUSINESS DATA
+- Name: Dr. Geyata Shrivastava Holistic Physiotherapy Clinic
+- Category: Physiotherapy / Holistic Wellness
+- City: Gurugram, Haryana
+- Phone: Not available in data
+- Address: Gurugram, Haryana
+- Google Rating: 5.0⭐ (383 reviews)
+
+## 🎯 DESIGN SYSTEM (UI-UX-Pro-Max)
+- Pattern: Social Proof — Hero-Centric with heavy review display
+- Style: Aurora UI — flowing gradients, ethereal, healing energy
+- Colors: Primary=#0D9488 (teal), Secondary=#5EEAD4 (mint), CTA=#F59E0B (amber), BG=#F0FDFA (mint white), Text=#1E293B
+- Typography: DM Sans + Playfair Display
+- Effects: Aurora gradient backgrounds, flowing wave dividers, soft glow on CTAs, floating particle effects
+- Anti-patterns to avoid: Dark themes, brutalism, cyberpunk — wrong for healthcare/healing
+
+## 📐 FOUNDATION (UX Architect)
+- CSS custom properties system with design tokens
+- Mobile-first responsive (Flexbox + CSS Grid)
+- Semantic HTML5 structure
+- WCAG AA compliant (contrast, focus, aria)
+- System preference dark/light theme support
+
+## 🎨 VISUAL SYSTEM (UI Designer)
+- Consistent component design across all sections
+- Proper typography hierarchy
+- Component states (hover, focus, active)
+- Inline SVG icons (Heroicons)
+- Aurora gradient section backgrounds
+
+## 🎬 NARRATIVE (Visual Storyteller)
+- Compelling hero with emotional hook: "Restore Your Body, Renew Your Life"
+- Service transformation narrative: chronic pain → relief → active living
+- Social proof: 383 Google reviews at 5.0⭐ — prominently displayed
+- Authentic business story in About section
+
+## ✨ DELIGHT (Whimsy Injector)
+- IntersectionObserver scroll reveal animations
+- Card elevation on hover
+- Button glow effects with aurora shimmer
+- Stats counter animation (383 reviews, 5.0 star rating)
+- Respects prefers-reduced-motion
+- Floating aurora gradient orbs in background
+
+## ⚙️ OPERATIONAL
+- Contact form (name, phone, message) with validation
+- WhatsApp floating button: wa.me/919876543210 (placeholder since no phone)
+- Google Maps embed for Gurugram, Haryana
+- Click-to-call on mobile
+- 5-6 niche-specific service cards with SVG icons
+- 3-4 testimonials with names + stars
+
+## 🖼️ IMAGES
+- Hero: https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600&q=80 (physiotherapy/clinic)
+- All images: loading="lazy", alt text, explicit dimensions
+- Service icons: inline SVG (Heroicons)
+
+## 📋 SEO
+- meta title: Dr. Geyata Shrivastava Holistic Physiotherapy Clinic | Gurugram's Top-Rated Physio
+- meta description: 5-star physiotherapy clinic in Gurugram with 383+ Google reviews. Expert treatment for back pain, sports injuries, post-surgical rehab. Book your consultation today.
+- Open Graph + Twitter Card tags
+- JSON-LD LocalBusiness schema
+
+## 📄 TECHNICAL
+- Single self-contained index.html
+- All CSS inline in <style>, all JS inline in <script>
+- NO frameworks (no Bootstrap, Tailwind, React)
+- IntersectionObserver only (vanilla JS)
+- Output to: /tmp/sites/dr-geyata-shrivastava-holistic-physiotherapy-clinic/index.html
+
+PROPER SPACING: Generous padding (min 80px vertical, target 120px), breathing room between sections, comfortable line-height (1.6-1.7+), proper margins. No cramped text. 2rem+ internal card padding.
+
+Build a 100% UNIQUE single-page website. DO NOT use any common template patterns. NO standard hero-cards-testimonials-footer layout. Every section must have a UNIQUE layout never seen before. Use Aurora UI flowing gradients and asymmetric layouts.
